@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="/estilo.css">
+  <title>FAQ</title>
+</head>
+
+<body>
+  <nav class="menu">
+    <a href="/">Início</a>
+    <a href="/contato">Contato</a>
+    <a href="/sobre">Sobre</a>
+    <a href="/servicos">Serviços</a>
+    <a href="/faq">FAQ</a>
+  </nav>
+
+  <main>
+    <section class="cartao destaque">
+      <h1>Perguntas Frequentes</h1>
+      <p>Respostas rápidas sobre a estrutura deste projeto.</p>
+    </section>
+
+    <section class="cartao">
+      <% for (let index=0; index < perguntas.length; index++) { %>
+        <details class="faq-item" <%=index===0 ? 'open' : '' %>>
+          <summary>
+            <%= perguntas[index].pergunta %>
+          </summary>
+          <p>
+            <%= perguntas[index].resposta %>
+          </p>
+        </details>
+        <% } %>
+    </section>
+  </main>
+</body>
+
+</html>

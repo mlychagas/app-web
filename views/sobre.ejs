@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="/estilo.css">
+  <title>Sobre</title>
+</head>
+
+<body>
+  <nav class="menu">
+    <a href="/">Início</a>
+    <a href="/contato">Contato</a>
+    <a href="/sobre">Sobre</a>
+    <a href="/servicos">Serviços</a>
+    <a href="/faq">FAQ</a>
+  </nav>
+
+  <main>
+    <section class="cartao destaque">
+      <h1>
+        <%= titulo %>
+      </h1>
+      <p>
+        <%= descricao %>
+      </p>
+    </section>
+
+    <section class="cartao">
+      <h2>Tecnologias Utilizadas</h2>
+      <div class="chips">
+        <% for (let index=0; index < tecnologias.length; index++) { %>
+          <span class="chip">
+            <%= tecnologias[index] %>
+          </span>
+          <% } %>
+      </div>
+    </section>
+  </main>
+</body>
+
+</html>

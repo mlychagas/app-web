@@ -1,0 +1,165 @@
+:root {
+    --cor-fundo: #f5f7fb;
+    --cor-texto: #1f2937;
+    --cor-destaque: #0f766e;
+    --cor-destaque-clara: #ccfbf1;
+    --cor-borda: #d1d5db;
+    --cor-branco: #ffffff;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(180deg, #eef6ff 0%, var(--cor-fundo) 100%);
+    color: var(--cor-texto);
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.topo {
+    background-color: var(--cor-branco);
+    border: 1px solid var(--cor-borda);
+    border-radius: 14px;
+    padding: 20px;
+    margin-bottom: 14px;
+}
+
+.topo h1 {
+    margin: 0 0 8px;
+}
+
+.menu {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 18px;
+}
+
+.menu a {
+    text-decoration: none;
+    color: var(--cor-branco);
+    background-color: var(--cor-destaque);
+    padding: 10px 14px;
+    border-radius: 10px;
+    font-weight: 600;
+}
+
+.menu a:hover {
+    background-color: #115e59;
+}
+
+main {
+    display: grid;
+    gap: 14px;
+}
+
+.cartao {
+    background-color: var(--cor-branco);
+    border: 1px solid var(--cor-borda);
+    border-radius: 14px;
+    padding: 18px;
+}
+
+.destaque {
+    background-color: var(--cor-destaque-clara);
+    border-color: #99f6e4;
+}
+
+.lista {
+    margin: 0;
+    padding-left: 18px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th,
+td {
+    border: 1px solid var(--cor-borda);
+    padding: 8px;
+    text-align: left;
+}
+
+th {
+    background-color: #f3f4f6;
+}
+
+.formulario {
+    display: grid;
+    gap: 12px;
+}
+
+.formulario label {
+    display: block;
+    margin-bottom: 4px;
+    font-weight: 600;
+}
+
+.formulario input,
+.formulario textarea {
+    width: 100%;
+    border: 1px solid var(--cor-borda);
+    border-radius: 8px;
+    padding: 10px;
+    font: inherit;
+}
+
+.formulario button {
+    width: fit-content;
+    padding: 10px 18px;
+    border: 0;
+    border-radius: 8px;
+    color: var(--cor-branco);
+    background-color: var(--cor-destaque);
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.chip {
+    background-color: #e5e7eb;
+    padding: 6px 10px;
+    border-radius: 999px;
+    font-weight: 600;
+}
+
+.grade-servicos {
+    display: grid;
+    gap: 12px;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+}
+
+.servico-item h2 {
+    margin-top: 0;
+}
+
+.faq-item + .faq-item {
+    margin-top: 10px;
+}
+
+.faq-item summary {
+    cursor: pointer;
+    font-weight: 700;
+}
+
+@media (max-width: 700px) {
+    body {
+        padding: 14px;
+    }
+
+    .menu a {
+        flex: 1 1 auto;
+        text-align: center;
+    }
+}

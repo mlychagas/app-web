@@ -1,0 +1,63 @@
+<header class="topo">
+    <h1>
+        <%= titulo %>
+    </h1>
+    <p>Projeto inicial em NestJS com MVC e templates EJS.</p>
+</header>
+
+<nav class="menu">
+    <a href="/">Início</a>
+    <a href="/contato">Contato</a>
+    <a href="/sobre">Sobre</a>
+    <a href="/servicos">Serviços</a>
+    <a href="/faq">FAQ</a>
+</nav>
+
+<main>
+    <section class="cartao">
+        <h2>Hora Atual</h2>
+        <p>
+            <%= HoraAtual %>
+        </p>
+    </section>
+
+    <section class="cartao">
+        <h2>Lista de Pessoas</h2>
+        <ul class="lista">
+            <% for (let index=0; index < listaPessoas.length; index++) { %>
+                <li><strong>
+                        <%= listaPessoas[index].nome %>
+                    </strong> - <%= listaPessoas[index].email %>
+                </li>
+                <% } %>
+        </ul>
+    </section>
+
+    <section class="cartao">
+        <h2>Tabela de Contatos</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>#</th>
+                    <th>Nome</th>
+                    <th>Email</th>
+                </tr>
+            </thead>
+            <tbody>
+                <% for (let index=0; index < listaPessoas.length; index++) { %>
+                    <tr>
+                        <td>
+                            <%= index + 1 %>
+                        </td>
+                        <td>
+                            <%= listaPessoas[index].nome %>
+                        </td>
+                        <td>
+                            <%= listaPessoas[index].email %>
+                        </td>
+                    </tr>
+                    <% } %>
+            </tbody>
+        </table>
+    </section>
+</main>

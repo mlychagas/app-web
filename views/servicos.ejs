@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="/estilo.css">
+  <title>Servicos</title>
+</head>
+
+<body>
+  <nav class="menu">
+    <a href="/">Início</a>
+    <a href="/contato">Contato</a>
+    <a href="/sobre">Sobre</a>
+    <a href="/servicos">Servicos</a>
+    <a href="/faq">FAQ</a>
+  </nav>
+
+  <main>
+    <section class="cartao destaque">
+      <h1>Servicos</h1>
+      <p>Exemplos de entregas que podem ser feitas em um projeto web simples.</p>
+    </section>
+
+    <section class="grade-servicos">
+      <% for (let index=0; index < servicos.length; index++) { %>
+        <article class="cartao servico-item">
+          <h2>
+            <%= servicos[index].nome %>
+          </h2>
+          <p>
+            <%= servicos[index].detalhe %>
+          </p>
+        </article>
+        <% } %>
+    </section>
+  </main>
+</body>
+
+</html>

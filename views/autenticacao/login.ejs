@@ -1,0 +1,43 @@
+<style>
+    .login-container {
+        width: 300px;
+        display: flex;
+        align-items: center;
+        background-color: rgb(243, 196, 135);
+        margin: 100px auto;
+    }
+
+    .login-container h1 {
+        text-align: center;
+    }
+
+    .login-container label {
+        display: block;
+        margin-bottom: 5px;
+    }
+
+    .login-container form {
+        padding: 20px;
+        align-items: center;
+    }
+</style>
+
+<div>
+    <h1>Login</h1>
+</div>
+<div class="login-container">
+    <form action="/login" method="POST">
+        <div>
+            <label for="username">Usuário</label>
+            <input type="text" id="username" name="username">
+        </div>
+        <div>
+            <label for="password">Senha</label>
+            <input type="password" id="password" name="password">
+        </div>
+        <button type="submit">Login</button>
+    </form>
+    </div>
+</body>
+
+</html>
